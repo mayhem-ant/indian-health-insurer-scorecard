@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+.venv/
+*.py[cod]
+*.twbr
+
+# Earlier Power BI prototype, kept locally
+/powerbi/
+
+# Fresh SQL exports and extraction diagnostics
+/tableau/data/
+/data/extracted/table62_icr_mismatches.csv

@@ -1,0 +1,90 @@
+=============================================================================
+calculated_fields.txt - every calculated field and parameter for the dashboard
+Create calculated fields with Analysis > Create Calculated Field (name = the heading line).
+Tableau renames CSV columns on import (nep_crore shows as "Nep Crore"). If a field below does not
+match what you see in the Data pane, use the name Tableau shows.
+
+Units: money in Rs crore. ICR and growth are PERCENT NUMBERS (87.0 means 87%), not fractions.
+Format them with a custom number format:   0.0"%"
+=============================================================================
+
+
+---------------------------------------------------------------------------
+DATA SOURCE 1: insurer_year_wide.csv      (Pages 1 and 2)
+---------------------------------------------------------------------------
+
+[Industry NEP (Rs cr)]
+{ FIXED [Year Key] : SUM([Nep Crore]) }
+// Total premium of ALL insurers in that year. FIXED ignores whatever else is in the view
+// (sector, insurer filter), so it is always the industry total.
+
+[Industry Claims (Rs cr)]
+{ FIXED [Year Key] : SUM([Claims Crore]) }
+
+[Industry ICR %]
+100 * MIN([Industry Claims (Rs cr)]) / MIN([Industry NEP (Rs cr)])
+// MIN() is just a way to collapse the repeated year total to one number.
+
+[Market Share]
+SUM([Nep Crore]) / MIN([Industry NEP (Rs cr)])
+// Put Sector on Color and Fy Label on Columns: each year's shares add to 100%.
+
+[ICR %]
+100 * SUM([Claims Crore]) / SUM([Nep Crore])
+// Always total claims / total premium for whatever is in the view. Never average the ICR column.
+
+[Insurers Reporting]
+COUNTD(IF [Nep Crore] > 0 THEN [Insurer Id] END)
+
+[Event Year?]
+IF [Is Event Year] = 1 THEN "Merger / demerger year" ELSE "Normal year" END
+
+[Latest Year?]
+[Year Key] = { FIXED : MAX([Year Key]) }
+// True only for the most recent year in the data. Lets KPI cards update themselves next year.
+
+[YoY % (table calc)]
+(SUM([Nep Crore]) - LOOKUP(SUM([Nep Crore]), -1)) / ABS(LOOKUP(SUM([Nep Crore]), -1))
+// OPTIONAL EXERCISE, as a fraction. LOOKUP(-1) means "the previous mark", not "the previous year",
+// so an insurer with a missing year gets a wrong number. The dashboard uses the SQL column
+// [Yoy Growth Pct] instead, which checks that the years really are 1 apart.
+// Where an insurer has no gaps the two agree: use that as a check.
+
+
+---------------------------------------------------------------------------
+DATA SOURCE 2: scorecard.csv              (Page 3)
+---------------------------------------------------------------------------
+
+PARAMETERS  (right-click in the Data pane > Create Parameter; then right-click each > Show Parameter)
+  Weight ICR        Integer, Range of values, min 0, max 100, step 5, current value 40
+  Weight Stability  Integer, Range of values, min 0, max 100, step 5, current value 30
+  Weight Growth     Integer, Range of values, min 0, max 100, step 5, current value 30
+
+[Weight Total]
+[Weight ICR] + [Weight Stability] + [Weight Growth]
+
+[Weighted Score]
+IF [Weight Total] > 0 THEN
+    ( [Weight ICR] * [Icr Fit Score]
+    + [Weight Stability] * [Stability Score]
+    + [Weight Growth] * [Growth Score] ) / [Weight Total]
+END
+// Dividing by the sum of the weights keeps the score valid at any slider setting.
+
+[Rank (live)]
+RANK(AVG([Weighted Score]), 'desc')
+// Table calculation. Compute using: Short Name. It re-ranks every time a slider moves.
+
+[Check vs SQL]
+AVG([Weighted Score]) - AVG([Total Score])
+// With the sliders at 40 / 30 / 30 this must be 0.00 for every insurer.
+
+[Weights Label]
+"ICR fit " + STR([Weight ICR]) + "  |  Stability " + STR([Weight Stability]) + "  |  Growth " + STR([Weight Growth])
+
+
+---------------------------------------------------------------------------
+DATA SOURCE 3: claims_status.csv          (optional side panel on Page 2)
+---------------------------------------------------------------------------
+No calculated fields needed. Use [Repudiation Pct] and [Paid Within 3m Pct] directly.
+The claims export covers standalone health insurers. Available years vary by insurer.

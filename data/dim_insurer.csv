@@ -1,0 +1,37 @@
+insurer_id,insurer_name,short_name,former_name,sector,status,successor_insurer_id,note
+1,National Insurance Co. Ltd.,National,,Public,Active,,
+2,The New India Assurance Co. Ltd.,New India,,Public,Active,,
+3,The Oriental Insurance Co. Ltd.,Oriental,,Public,Active,,
+4,United India Insurance Co. Ltd.,United India,,Public,Active,,
+5,Acko General Insurance Ltd.,Acko,,Private,Active,,Started reporting health premium in FY2018-19
+6,Bajaj Allianz General Insurance Co. Ltd.,Bajaj Allianz,,Private,Active,,
+7,Bharti AXA General Insurance Co. Ltd.,Bharti AXA,,Private,Demerged,13,General insurance business demerged into ICICI Lombard w.e.f. 1 Apr 2021; no health premium reported after FY2020-21
+8,Cholamandalam MS General Insurance Co. Ltd.,Chola MS,,Private,Active,,
+9,Future Generali India Insurance Co. Ltd.,Future Generali,,Private,Active,,
+10,Go Digit General Insurance Ltd.,Go Digit,,Private,Active,,Started reporting health premium in FY2018-19
+11,HDFC ERGO General Insurance Co. Ltd. (erstwhile),HDFC ERGO (erstwhile),,Private,Merged,12,Erstwhile HDFC ERGO General; merged with L&T General w.e.f. 1 Jan 2017. Reports separately in FY2015-16 and FY2016-17 only
+12,HDFC ERGO General Insurance Co. Ltd.,HDFC ERGO General,L&T General Insurance Co. Ltd.,Private,Active,,This is the L&T General series renamed HDFC ERGO General (Handbook footnote ^^). FY2015-16 and FY2016-17 are L&T figures only. Combined business from FY2017-18. Absorbed HDFC ERGO Health (insurer 31): NEP rises about 3.7x in FY2020-21
+13,ICICI Lombard General Insurance Co. Ltd.,ICICI Lombard,,Private,Active,,Received Bharti AXA general insurance business w.e.f. 1 Apr 2021
+14,IFFCO Tokio General Insurance Co. Ltd.,IFFCO Tokio,,Private,Active,,
+15,Kotak Mahindra General Insurance Co. Ltd.,Kotak,,Private,Active,,
+16,Kshema General Insurance Co. Ltd.,Kshema,,Private,Active,,No health premium reported in any year
+17,Liberty General Insurance Ltd.,Liberty,,Private,Active,,
+18,Magma HDI General Insurance Co. Ltd.,Magma HDI,,Private,Active,,
+19,Navi General Insurance Limited,Navi,,Private,Active,,
+20,Raheja QBE General Insurance Co. Ltd.,Raheja QBE,,Private,Active,,
+21,Reliance General Insurance Co. Ltd.,Reliance General,,Private,Active,,Took over the Reliance Health portfolio (Handbook footnote @); date not stated. Large unexplained swings in some years
+22,Royal Sundaram General Insurance Co. Ltd.,Royal Sundaram,,Private,Active,,
+23,SBI General Insurance Co. Ltd.,SBI General,,Private,Active,,
+24,Shriram General Insurance Co. Ltd.,Shriram,,Private,Active,,Very small health premium
+25,Tata AIG General Insurance Co. Ltd.,Tata AIG,,Private,Active,,
+26,Universal Sompo General Insurance Co. Ltd.,Universal Sompo,,Private,Active,,
+27,Zuno General Insurance Co. Ltd.,Zuno,Edelweiss General Insurance Co. Ltd.,Private,Active,,Renamed from Edelweiss General; this edition only uses the Zuno name
+28,Aditya Birla Health Insurance Co. Ltd.,Aditya Birla Health,,Standalone Health,Active,,Source spells 'insurance' in lower case
+29,Care Health Insurance Ltd.,Care Health,,Standalone Health,Active,,
+30,Galaxy Health Insurance Co. Ltd.,Galaxy Health,,Standalone Health,Active,,New insurer; very small
+31,HDFC ERGO Health Insurance Co. Ltd.,HDFC ERGO Health,,Standalone Health,Merged,12,Merged into HDFC ERGO General w.e.f. 1 Mar 2020; last full year FY2019-20
+32,ManipalCigna Health Insurance Co. Ltd.,ManipalCigna,,Standalone Health,Active,,
+33,Narayana Health Insurance Co. Ltd.,Narayana Health,,Standalone Health,Active,,New insurer; very small
+34,Niva Bupa Health Insurance Co. Ltd.,Niva Bupa,,Standalone Health,Active,,
+35,Reliance Health Insurance Ltd.,Reliance Health,,Standalone Health,Run-off,21,IRDAI directed it to stop selling new policies (order 6 Nov 2019); portfolio taken over by Reliance General
+36,Star Health & Allied Insurance Co. Ltd.,Star Health,,Standalone Health,Active,,Source has a double space in the name

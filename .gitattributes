@@ -1,0 +1,10 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.sql text eol=lf
+*.csv text eol=lf
+# The SQL Server bulk loader reads these six input files with CRLF row endings.
+data/*.csv text eol=crlf
+sql/03_checks.sql text eol=crlf
+*.png binary
+*.twbx binary

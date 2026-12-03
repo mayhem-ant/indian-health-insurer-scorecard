@@ -1,0 +1,7 @@
+event_id,insurer_id,related_insurer_id,event_type,effective_date,impact_year_key,description
+1,27,,Rename,,,Formerly Edelweiss General Insurance Co. Ltd.; the Handbook gives no rename date
+2,12,,Rename,,,L&T General Insurance Co. Ltd. renamed HDFC ERGO General (Handbook footnote ^^); no rename date given. Pre-merger rows under this name are L&T figures
+3,11,12,Merger,2017-01-01,2018,Erstwhile HDFC ERGO General merged with L&T General (renamed HDFC ERGO General) w.e.f. 1 Jan 2017. Erstwhile entity reports separately through FY2016-17; combined business from FY2017-18
+4,31,12,Merger,2020-03-01,2021,"HDFC ERGO Health merged into HDFC ERGO General w.e.f. 1 Mar 2020. HDFC ERGO General NEP rises about 3.7x in FY2020-21 (+266%), which is not organic growth"
+5,7,13,Demerger,2021-04-01,2022,Bharti AXA general insurance business demerged into ICICI Lombard w.e.f. 1 Apr 2021. Bharti AXA reports no health premium after FY2020-21; ICICI Lombard FY2021-22 growth may include this
+6,35,21,RunOff,2019-11-06,2020,IRDAI order dated 6 Nov 2019 directed Reliance Health to stop selling new policies; portfolio taken over by Reliance General

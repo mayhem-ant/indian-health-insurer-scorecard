@@ -1,0 +1,201 @@
+fiscal_year,sector,insurer_raw,segment,segment_label_raw,nep_lakh,claims_lakh,icr_published
+2015-16,Public Sector Insurers,Public Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY,173326.22921999998,203303.80357,1.172954632919118
+2015-16,Public Sector Insurers,Public Sector Insurers Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,763472.9326374212,998058.493841114,1.3072611368071894
+2015-16,Public Sector Insurers,Public Sector Insurers Total,family_floater,Individual Family Floater,138944.11245727015,135465.63697491336,0.9749649307132281
+2015-16,Public Sector Insurers,Public Sector Insurers Total,individual_other,Individual Other than Family Floater,302394.7977823751,281639.9668591821,0.9313651191244048
+2015-16,Public Sector Insurers,Public Sector Insurers Total,total,Total,1378138.0720970668,1618467.9012452096,1.1743873375346499
+2016-17,Public Sector Insurers,Public Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY,230766.2556817455,285902.5326747,1.2389269472266087
+2016-17,Public Sector Insurers,Public Sector Insurers Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,932780.21001998,1282616.94223577,1.3750473353291839
+2016-17,Public Sector Insurers,Public Sector Insurers Total,family_floater,Individual Family Floater,283486.657052749,246586.026057064,0.8698329177841382
+2016-17,Public Sector Insurers,Public Sector Insurers Total,individual_other,Individual Other than Family Floater,211737.8169226493,214890.1256903505,1.0148877929012217
+2016-17,Public Sector Insurers,Public Sector Insurers Total,total,Total,1658770.939677124,2029995.6266578843,1.2237950268486246
+2017-18,Public Sector Insurers,Public Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY,226062.4755045,262060.47360149998,1.1592391573022627
+2017-18,Public Sector Insurers,Public Sector Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,1027586.9925928761,1193064.464735575,1.161035000769283
+2017-18,Public Sector Insurers,Public Sector Insurers Total,family_floater,Individual Family Floater,217447.16375746083,189739.5100279104,0.8725775344650833
+2017-18,Public Sector Insurers,Public Sector Insurers Total,individual_other,Individual Other than Family Floater,276303.6426833463,245711.4737417632,0.8892806166271113
+2017-18,Public Sector Insurers,Public Sector Insurers Total,total,Total,1747400.2745381831,1890575.922106749,1.0819363769451193
+2018-19,Public Sector Insurers,Public Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,162722.33496675,140374.4393540275,0.8626623959317633
+2018-19,Public Sector Insurers,Public Sector Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,1127920.0429768923,1294606.9750335915,1.1477825782905378
+2018-19,Public Sector Insurers,Public Sector Insurers Total,family_floater,Individual Family Floater,249983.16701975212,230910.12222730025,0.9237026835853118
+2018-19,Public Sector Insurers,Public Sector Insurers Total,individual_other,Individual Other than Family Floater,295253.6578727581,261687.34356490427,0.8863136377388439
+2018-19,Public Sector Insurers,Public Sector Insurers Total,total,Total,1835879.2028361524,1927578.8801798234,1.0499486443345558
+2019-20,Public Sector Insurers,Public Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY,113642.092134,109715.875673975,0.9654510367919358
+2019-20,Public Sector Insurers,Public Sector Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,1301374.9271356445,1381851.5835391767,1.0618397163841655
+2019-20,Public Sector Insurers,Public Sector Insurers Total,family_floater,Individual Family Floater,275462.7835294139,250516.96420558612,0.9094403280029149
+2019-20,Public Sector Insurers,Public Sector Insurers Total,individual_other,Individual Other than Family Floater,311202.1891482301,287638.2200427904,0.9242808375804328
+2019-20,Public Sector Insurers,Public Sector Insurers Total,total,Total,2024784.9515360384,2055999.0236979872,1.0154159937519633
+2020-21,Public Sector Insurers,Public Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,203589.4278642,253807.95953195498,1.2466657143967819
+2020-21,Public Sector Insurers,Public Sector Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,1455933.5158017548,1519002.8126926338,1.0433188028205724
+2020-21,Public Sector Insurers,Public Sector Insurers Total,family_floater,Individual Family Floater,301358.49851531204,282769.5518541633,0.9383161691051356
+2020-21,Public Sector Insurers,Public Sector Insurers Total,individual_other,Individual Other than Family Floater,360052.70495589555,349042.3386739778,0.9694201261916184
+2020-21,Public Sector Insurers,Public Sector Insurers Total,total,Total,2320934.1471371623,2404622.66275273,1.0360581172536911
+2021-22,Public Sector Insurers,Public Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,346241.13936475,419900.538866915,1.2127401718851438
+2021-22,Public Sector Insurers,Public Sector Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,1799152.5455297981,2344874.223290322,1.3033215160751277
+2021-22,Public Sector Insurers,Public Sector Insurers Total,family_floater,Individual Family Floater,332364.13988702785,395550.4396948157,1.190111664360858
+2021-22,Public Sector Insurers,Public Sector Insurers Total,individual_other,Individual Other than Family Floater,377139.3417584527,441628.18085247726,1.1709947278195332
+2021-22,Public Sector Insurers,Public Sector Insurers Total,total,Total,2854897.166540029,3601953.38270453,1.2616753503138924
+2022-23,Public Sector Insurers,Public Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,647488.9614416172,657108.344451606,1.0148564432489653
+2022-23,Public Sector Insurers,Public Sector Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,2185115.4412627486,2337661.174576843,1.0698112925447731
+2022-23,Public Sector Insurers,Public Sector Insurers Total,family_floater,Individual Family Floater,348544.29272269877,372406.78309752286,1.0684632939716763
+2022-23,Public Sector Insurers,Public Sector Insurers Total,individual_other,Individual Other than Family Floater,353868.93043493107,341572.1576530328,0.9652504876119398
+2022-23,Public Sector Insurers,Public Sector Insurers Total,total,Total,3535017.6258619954,3708748.459779005,1.0491456768549057
+2023-24,Public Sector Insurers,Public Sector Insurers Total,govt_sponsored,Government Sponsored Schemes  including RSBY,591590.2811387455,679623.144885652,1.1488071500726027
+2023-24,Public Sector Insurers,Public Sector Insurers Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,2406935.873210537,2480947.965757313,1.0307495074424455
+2023-24,Public Sector Insurers,Public Sector Insurers Total,family_floater,Family/Floater Insurance excluding Individual Policies,396034.61212902254,408364.66348024126,1.0311337720835414
+2023-24,Public Sector Insurers,Public Sector Insurers Total,individual_other,Individual Insurance excluding Family /Floater Policies,399140.67181768524,352942.37432873395,0.8842556002159229
+2023-24,Public Sector Insurers,Public Sector Insurers Total,total,Total,3793701.43829599,3921878.148451941,1.0337867152280502
+2024-25,Public Sector Insurers,Public Sector Insurers Total,govt_sponsored,Government Sponsored Schemes  including RSBY,487478.11559319997,460404.63026,0.9444621523157918
+2024-25,Public Sector Insurers,Public Sector Insurers Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,2562338.1105500003,2654828.1373656,1.0360959494122917
+2024-25,Public Sector Insurers,Public Sector Insurers Total,family_floater,Family/Floater Insurance excluding Individual Policies,464580.24698704004,466475.2053528506,1.0040788612475455
+2024-25,Public Sector Insurers,Public Sector Insurers Total,individual_other,Individual Insurance excluding Family /Floater Policies,386787.40034296,342631.8621915494,0.8858402881989992
+2024-25,Public Sector Insurers,Public Sector Insurers Total,total,Total,3901183.8734732,3924339.83517,1.0059356242740192
+2015-16,Private Sector Insurers,Private Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY,49429.767119465774,40553.631847064,0.8204293528037625
+2015-16,Private Sector Insurers,Private Sector Insurers Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,192952.30188724605,180177.65249070057,0.9337937445078499
+2015-16,Private Sector Insurers,Private Sector Insurers Total,family_floater,Individual Family Floater,64693.83616256476,42826.363947706166,0.6619852290114733
+2015-16,Private Sector Insurers,Private Sector Insurers Total,individual_other,Individual Other than Family Floater,64923.30872033525,36895.32172355707,0.5682908411598058
+2015-16,Private Sector Insurers,Private Sector Insurers Total,total,Total,371998.8520432245,300452.8295367115,0.8076713890014916
+2016-17,Private Sector Insurers,Private Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY,37807.803974331786,43428.411305464826,1.1486626235935031
+2016-17,Private Sector Insurers,Private Sector Insurers Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,225379.3884257436,206931.2951065425,0.9181464931284999
+2016-17,Private Sector Insurers,Private Sector Insurers Total,family_floater,Individual Family Floater,78437.8076080243,50839.5368444692,0.648150915927286
+2016-17,Private Sector Insurers,Private Sector Insurers Total,individual_other,Individual Other than Family Floater,69341.77897691578,44229.16560769302,0.6378429607699728
+2016-17,Private Sector Insurers,Private Sector Insurers Total,total,Total,410966.7789850154,345428.40886416956,0.840526355237985
+2017-18,Private Sector Insurers,Private Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY,44928.98558345114,48948.82555086223,1.0894709710270363
+2017-18,Private Sector Insurers,Private Sector Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,288434.4641650908,246375.7523717935,0.8541827797345873
+2017-18,Private Sector Insurers,Private Sector Insurers Total,family_floater,Individual Family Floater,96039.7530637768,66834.08937690718,0.6959002625977692
+2017-18,Private Sector Insurers,Private Sector Insurers Total,individual_other,Individual Other than Family Floater,78531.36985679065,43858.45493757493,0.558483253476349
+2017-18,Private Sector Insurers,Private Sector Insurers Total,total,Total,507934.5726691094,406017.12223713787,0.7993492549711418
+2018-19,Private Sector Insurers,Private Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,46339.335074562565,42919.376440350934,0.9261975030779201
+2018-19,Private Sector Insurers,Private Sector Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,472371.1680249402,431476.8884037922,0.9134276552226218
+2018-19,Private Sector Insurers,Private Sector Insurers Total,family_floater,Individual Family Floater,136963.4683937806,99345.02571220128,0.725339587827731
+2018-19,Private Sector Insurers,Private Sector Insurers Total,individual_other,Individual Other than Family Floater,77380.85419965189,42102.97699314714,0.5441007007303952
+2018-19,Private Sector Insurers,Private Sector Insurers Total,total,Total,733054.8256929354,615844.1026289715,0.8401064709543818
+2019-20,Private Sector Insurers,Private Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY,5727.995273682907,773.6484761906763,0.13506444038897514
+2019-20,Private Sector Insurers,Private Sector Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,555701.4740858754,484500.7701688957,0.8718723860970419
+2019-20,Private Sector Insurers,Private Sector Insurers Total,family_floater,Individual Family Floater,163961.91911902206,120731.207187964,0.7363368752736035
+2019-20,Private Sector Insurers,Private Sector Insurers Total,individual_other,Individual Other than Family Floater,84908.01283906282,44850.2012413826,0.5282210682093457
+2019-20,Private Sector Insurers,Private Sector Insurers Total,total,Total,881493.8634537463,724494.9668537113,0.821894509866576
+2020-21,Private Sector Insurers,Private Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,34316.30808802525,33124.0444433145,0.9652566458590924
+2020-21,Private Sector Insurers,Private Sector Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,693768.422838721,622904.5533024138,0.8978565942128779
+2020-21,Private Sector Insurers,Private Sector Insurers Total,family_floater,Individual Family Floater,271680.49455733766,212492.36511412007,0.7821406739572684
+2020-21,Private Sector Insurers,Private Sector Insurers Total,individual_other,Individual Other than Family Floater,168396.54110060036,133564.7542704689,0.7931561622199657
+2020-21,Private Sector Insurers,Private Sector Insurers Total,total,Total,1168161.7665846841,1002085.7171303176,0.8578312916883784
+2021-22,Private Sector Insurers,Private Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,57360.05730456166,64076.454164288225,1.117091878483748
+2021-22,Private Sector Insurers,Private Sector Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,854167.6538324098,907022.4188941625,1.0618786778270148
+2021-22,Private Sector Insurers,Private Sector Insurers Total,family_floater,Individual Family Floater,334225.17115802126,345113.8043879101,1.0325787348456192
+2021-22,Private Sector Insurers,Private Sector Insurers Total,individual_other,Individual Other than Family Floater,166570.03660739333,168311.1229392691,1.0104525781907554
+2021-22,Private Sector Insurers,Private Sector Insurers Total,total,Total,1412322.918902386,1484523.80038563,1.0511220773357954
+2022-23,Private Sector Insurers,Private Sector Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,24124.888775499996,29836.268070041497,1.2367422021170802
+2022-23,Private Sector Insurers,Private Sector Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,1162369.5846115781,1038882.6818903562,0.8937627890852918
+2022-23,Private Sector Insurers,Private Sector Insurers Total,family_floater,Individual Family Floater,383054.79371214553,312484.31169323967,0.8157692236794261
+2022-23,Private Sector Insurers,Private Sector Insurers Total,individual_other,Individual Other than Family Floater,181685.58495529118,139204.94657665954,0.7661859723814347
+2022-23,Private Sector Insurers,Private Sector Insurers Total,total,Total,1751234.8520545147,1520408.208230297,0.8681920682691895
+2023-24,Private Sector Insurers,Private Sector Insurers Total,govt_sponsored,Government Sponsored Schemes  including RSBY,46711.0013279541,56627.60248839419,1.2122969081912083
+2023-24,Private Sector Insurers,Private Sector Insurers Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,1620732.217512393,1471491.8133240077,0.9079179135357417
+2023-24,Private Sector Insurers,Private Sector Insurers Total,family_floater,Family/Floater Insurance excluding Individual Policies,431277.51665846916,352731.50028524327,0.8178759306031089
+2023-24,Private Sector Insurers,Private Sector Insurers Total,individual_other,Individual Insurance excluding Family /Floater Policies,226362.34772868984,181794.8301857464,0.8031142635242476
+2023-24,Private Sector Insurers,Private Sector Insurers Total,total,Total,2325083.083227506,2062645.7462833913,0.8871277595036222
+2024-25,Private Sector Insurers,Private Sector Insurers Total,govt_sponsored,Government Sponsored Schemes  including RSBY,147177.67563749815,144110.13386888607,0.9791575607147955
+2024-25,Private Sector Insurers,Private Sector Insurers Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,1988266.1025603926,1745415.7279967628,0.8778582131180033
+2024-25,Private Sector Insurers,Private Sector Insurers Total,family_floater,Family/Floater Insurance excluding Individual Policies,444171.1970723123,435055.98709065124,0.9794781605792032
+2024-25,Private Sector Insurers,Private Sector Insurers Total,individual_other,Individual Insurance excluding Family /Floater Policies,271902.65495320666,172982.2605780221,0.6361918775960156
+2024-25,Private Sector Insurers,Private Sector Insurers Total,total,Total,2851517.63022341,2497564.1095343223,0.8758718806653998
+2015-16,Stand-alone Health Insurers,Stand-alone Health Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY,1771.1350041135074,1326.4339763275736,0.7489174869487057
+2015-16,Stand-alone Health Insurers,Stand-alone Health Insurers Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,55472.72473237483,40571.036451520864,0.731369094401864
+2015-16,Stand-alone Health Insurers,Stand-alone Health Insurers Total,family_floater,Individual Family Floater,148360.394593774,80200.29186320861,0.5405775044128539
+2015-16,Stand-alone Health Insurers,Stand-alone Health Insurers Total,individual_other,Individual Other than Family Floater,89916.28603236986,48999.227137970636,0.5449427384081558
+2015-16,Stand-alone Health Insurers,Stand-alone Health Insurers Total,total,Total,295520.54036263213,171096.98942902766,0.5789681800766715
+2016-17,Stand-alone Health Insurers,Stand-alone Health Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY,2468.895911029602,1354.840696204765,0.5487637976765722
+2016-17,Stand-alone Health Insurers,Stand-alone Health Insurers Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,78831.7589537612,60049.5102052827,0.7617426149339731
+2016-17,Stand-alone Health Insurers,Stand-alone Health Insurers Total,family_floater,Individual Family Floater,184904.2086835425,103255.84336465743,0.5584288432362101
+2016-17,Stand-alone Health Insurers,Stand-alone Health Insurers Total,individual_other,Individual Other than Family Floater,135032.5285023728,68774.5692817755,0.5093185326864926
+2016-17,Stand-alone Health Insurers,Stand-alone Health Insurers Total,total,Total,401237.3920507061,233434.76354792042,0.5817871618466214
+2017-18,Stand-alone Health Insurers,Stand-alone Health Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY,3571.948169410485,3503.5893489000005,0.980862314549831
+2017-18,Stand-alone Health Insurers,Stand-alone Health Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,116928.86690451075,99774.96148841744,0.8532962315447566
+2017-18,Stand-alone Health Insurers,Stand-alone Health Insurers Total,family_floater,Individual Family Floater,261639.7234160906,145315.32527655707,0.5554023807212919
+2017-18,Stand-alone Health Insurers,Stand-alone Health Insurers Total,individual_other,Individual Other than Family Floater,150048.14285703344,79535.2332455897,0.5300647627566523
+2017-18,Stand-alone Health Insurers,Stand-alone Health Insurers Total,total,Total,532188.6813470452,328129.10935946414,0.6165653664954367
+2018-19,Stand-alone Health Insurers,Stand-alone Health Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,5699.949199519469,10386.024437149843,1.82212578982729
+2018-19,Stand-alone Health Insurers,Stand-alone Health Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,173909.73580815358,136478.4632013503,0.7847660889549327
+2018-19,Stand-alone Health Insurers,Stand-alone Health Insurers Total,family_floater,Individual Family Floater,380117.58854595525,216371.7305493696,0.569223148492143
+2018-19,Stand-alone Health Insurers,Stand-alone Health Insurers Total,individual_other,Individual Other than Family Floater,172428.19268619642,96066.9583520965,0.5571418273050602
+2018-19,Stand-alone Health Insurers,Stand-alone Health Insurers Total,total,Total,732155.4662398248,459303.17653996625,0.6273301200615731
+2019-20,Stand-alone Health Insurers,Stand-alone Health Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY,41.72936028000001,-468.85181,-11.23553792471414
+2019-20,Stand-alone Health Insurers,Stand-alone Health Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,237261.5542119032,203623.48625076612,0.8582236887351155
+2019-20,Stand-alone Health Insurers,Stand-alone Health Insurers Total,family_floater,Individual Family Floater,569496.5919594853,340724.44981198147,0.5982905861466876
+2019-20,Stand-alone Health Insurers,Stand-alone Health Insurers Total,individual_other,Individual Other than Family Floater,124265.01409208511,69837.853620362,0.5620073689333789
+2019-20,Stand-alone Health Insurers,Stand-alone Health Insurers Total,total,Total,945196.634629581,625297.6887225611,0.6615530206237065
+2020-21,Stand-alone Health Insurers,Stand-alone Health Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,95.51096,-1118.3477069999926,-11.70910340551485
+2020-21,Stand-alone Health Insurers,Stand-alone Health Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,210277.02402353595,168113.42519157796,0.7994854690960498
+2020-21,Stand-alone Health Insurers,Stand-alone Health Insurers Total,family_floater,Individual Family Floater,506118.8531047284,436049.08725598984,0.8615547209535792
+2020-21,Stand-alone Health Insurers,Stand-alone Health Insurers Total,individual_other,Individual Other than Family Floater,135237.20289647114,62093.570262111185,0.45914562658949704
+2020-21,Stand-alone Health Insurers,Stand-alone Health Insurers Total,total,Total,851728.5909847354,665137.735002679,0.7809268610246753
+2021-22,Stand-alone Health Insurers,Stand-alone Health Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,0.0,-390.6046416250074,0.0
+2021-22,Stand-alone Health Insurers,Stand-alone Health Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,336596.8665017873,295300.8524915627,0.8773131359201013
+2021-22,Stand-alone Health Insurers,Stand-alone Health Insurers Total,family_floater,Individual Family Floater,1025990.0549806217,829820.8154687267,0.8088000575058204
+2021-22,Stand-alone Health Insurers,Stand-alone Health Insurers Total,individual_other,Individual Other than Family Floater,176720.32294303272,124875.2829708423,0.7066266114231632
+2021-22,Stand-alone Health Insurers,Stand-alone Health Insurers Total,total,Total,1539307.2444254416,1249606.3462895066,0.8117978725916618
+2022-23,Stand-alone Health Insurers,Stand-alone Health Insurers Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,0.0,0.0,0.0
+2022-23,Stand-alone Health Insurers,Stand-alone Health Insurers Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,472627.1450608646,286423.04349257745,0.6060232605888349
+2022-23,Stand-alone Health Insurers,Stand-alone Health Insurers Total,family_floater,Individual Family Floater,1246936.554879427,781388.1102895075,0.63
+2022-23,Stand-alone Health Insurers,Stand-alone Health Insurers Total,individual_other,Individual Other than Family Floater,265265.8437396671,166169.6122595984,0.63
+2022-23,Stand-alone Health Insurers,Stand-alone Health Insurers Total,total,Total,1984829.5436799587,1233980.7660416835,0.6217061661395016
+2023-24,Stand-alone Health Insurers,Stand-alone Health Insurers Total,govt_sponsored,Government Sponsored Schemes  including RSBY,0.0,-388.3138447157086,0.0
+2023-24,Stand-alone Health Insurers,Stand-alone Health Insurers Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,650039.587532718,432857.18591057375,0.665893576656648
+2023-24,Stand-alone Health Insurers,Stand-alone Health Insurers Total,family_floater,Family/Floater Insurance excluding Individual Policies,1584886.2501633656,1015236.3444969562,0.6405736338442639
+2023-24,Stand-alone Health Insurers,Stand-alone Health Insurers Total,individual_other,Individual Insurance excluding Family /Floater Policies,286194.52431002003,183813.65357191712,0.6422682405090361
+2023-24,Stand-alone Health Insurers,Stand-alone Health Insurers Total,total,Total,2521120.3620061036,1631518.8701347313,0.6471404121445834
+2024-25,Stand-alone Health Insurers,Stand-alone Health Insurers Total,govt_sponsored,Government Sponsored Schemes  including RSBY,0.0,0.0,0.0
+2024-25,Stand-alone Health Insurers,Stand-alone Health Insurers Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,791012.4511666124,535858.422999372,0.6774336133509271
+2024-25,Stand-alone Health Insurers,Stand-alone Health Insurers Total,family_floater,Family/Floater Insurance excluding Individual Policies,1917352.5298059862,1325368.9625296816,0.6912494921650082
+2024-25,Stand-alone Health Insurers,Stand-alone Health Insurers Total,individual_other,Individual Insurance excluding Family /Floater Policies,293480.98497867136,201828.50028053348,0.6877055434961189
+2024-25,Stand-alone Health Insurers,Stand-alone Health Insurers Total,total,Total,3001845.9659512704,2063055.8858095868,0.6872624076018552
+2015-16,Stand-alone Health Insurers,Grand Total,govt_sponsored,Government Sponsored Schemes including RSBY,224527.13134357927,245183.86939339156,1.0920010776702198
+2015-16,Stand-alone Health Insurers,Grand Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,1011897.959257042,1218807.1827833354,1.204476371983407
+2015-16,Stand-alone Health Insurers,Grand Total,family_floater,Individual Family Floater,351998.3432136089,258492.29278582815,0.7343565609596152
+2015-16,Stand-alone Health Insurers,Grand Total,individual_other,Individual Other than Family Floater,457234.39253508026,367534.5157207098,0.8038208011496238
+2015-16,Stand-alone Health Insurers,Grand Total,total,Total,2045657.4645029234,2090017.720210949,1.0216850848579406
+2016-17,Stand-alone Health Insurers,Grand Total,govt_sponsored,Government Sponsored Schemes including RSBY,271042.9555671069,330685.7846763696,1.220049360753432
+2016-17,Stand-alone Health Insurers,Grand Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,1236991.3573994846,1549597.747547595,1.2527150964136888
+2016-17,Stand-alone Health Insurers,Grand Total,family_floater,Individual Family Floater,546828.6733443157,400681.40626619064,0.7327366427508052
+2016-17,Stand-alone Health Insurers,Grand Total,individual_other,Individual Other than Family Floater,416112.1244019379,327893.86057981907,0.7879940077475234
+2016-17,Stand-alone Health Insurers,Grand Total,total,Total,2470975.1107128453,2608858.7990699746,1.055801326269673
+2017-18,Stand-alone Health Insurers,Grand Total,govt_sponsored,Government Sponsored Schemes including RSBY,274563.40925736167,314512.88850126223,1.145501832716733
+2017-18,Stand-alone Health Insurers,Grand Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,1432950.3236624775,1539215.178595786,1.074158087114776
+2017-18,Stand-alone Health Insurers,Grand Total,family_floater,Individual Family Floater,575126.6402373282,401888.9246813747,0.6987833575497975
+2017-18,Stand-alone Health Insurers,Grand Total,individual_other,Individual Other than Family Floater,504883.15539717034,369105.16192492784,0.7310704625005133
+2017-18,Stand-alone Health Insurers,Grand Total,total,Total,2787523.5285543376,2624722.153703351,0.9415964123052915
+2018-19,Stand-alone Health Insurers,Grand Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,214761.61924083205,193679.84023152827,0.9018363752153367
+2018-19,Stand-alone Health Insurers,Grand Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,1774200.9468099861,1862562.326638734,1.0498034791310542
+2018-19,Stand-alone Health Insurers,Grand Total,family_floater,Individual Family Floater,767064.223959488,546626.8784888712,0.7126220483432961
+2018-19,Stand-alone Health Insurers,Grand Total,individual_other,Individual Other than Family Floater,545062.7047586064,399857.27891014796,0.7335986766646123
+2018-19,Stand-alone Health Insurers,Grand Total,total,Total,3301089.4947689124,3002726.159348761,0.9096167080919938
+2019-20,Stand-alone Health Insurers,Grand Total,govt_sponsored,Government Sponsored Schemes including RSBY,119411.81676796291,110020.67234016568,0.921354982429873
+2019-20,Stand-alone Health Insurers,Grand Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,2094337.955433423,2069975.8399588387,0.9883676292971816
+2019-20,Stand-alone Health Insurers,Grand Total,family_floater,Individual Family Floater,1008921.2946079213,711972.6212055315,0.7056770681822238
+2019-20,Stand-alone Health Insurers,Grand Total,individual_other,Individual Other than Family Floater,520375.2160793781,402326.27490453504,0.7731464959760193
+2019-20,Stand-alone Health Insurers,Grand Total,total,Total,3851475.4496193654,3405791.6792742596,0.88428232863612
+2020-21,Stand-alone Health Insurers,Grand Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,238001.24691222527,285813.6562682695,1.2008914237902184
+2020-21,Stand-alone Health Insurers,Grand Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,2359978.962664012,2310020.7911866256,0.9788310945700159
+2020-21,Stand-alone Health Insurers,Grand Total,family_floater,Individual Family Floater,1079157.846177378,931311.0042242731,0.8629979455954364
+2020-21,Stand-alone Health Insurers,Grand Total,individual_other,Individual Other than Family Floater,663686.4489529671,544700.663206558,0.8207198806995061
+2020-21,Stand-alone Health Insurers,Grand Total,total,Total,4340824.504706582,4071846.114885726,0.9380351844380685
+2021-22,Stand-alone Health Insurers,Grand Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,403601.19666931167,483586.3883895782,1.1981787774177537
+2021-22,Stand-alone Health Insurers,Grand Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,2989917.0658639953,3547197.494676047,1.1863865841546393
+2021-22,Stand-alone Health Insurers,Grand Total,family_floater,Individual Family Floater,1692579.366025671,1570485.0595514525,0.9278649445190231
+2021-22,Stand-alone Health Insurers,Grand Total,individual_other,Individual Other than Family Floater,720429.7013088787,734814.5867625887,1.019967091067422
+2021-22,Stand-alone Health Insurers,Grand Total,total,Total,5806527.3298678575,6336083.529379666,1.0912001562083167
+2022-23,Stand-alone Health Insurers,Grand Total,govt_sponsored,Government Sponsored Schemes including RSBY & PMJAY,671613.8502171172,686944.6125216476,1.0228267512642484
+2022-23,Stand-alone Health Insurers,Grand Total,group,Group Insurance Schemes excluding Govt Sponsored Schemes,3820112.170935191,3662966.8999597766,0.9588637024401971
+2022-23,Stand-alone Health Insurers,Grand Total,family_floater,Individual Family Floater,1978535.6413142714,1466279.20508027,0.7410931471046296
+2022-23,Stand-alone Health Insurers,Grand Total,individual_other,Individual Other than Family Floater,800820.3591298894,646946.7164892907,0.8078549815993863
+2022-23,Stand-alone Health Insurers,Grand Total,total,Total,7271082.021596469,6463137.434050986,0.8888824819819475
+2023-24,Stand-alone Health Insurers,Grand Total,govt_sponsored,Government Sponsored Schemes  including RSBY,638301.2824666995,735862.4335293305,1.1528449867523505
+2023-24,Stand-alone Health Insurers,Grand Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,4677707.678255647,4385296.964991895,0.9374884594385781
+2023-24,Stand-alone Health Insurers,Grand Total,family_floater,Family/Floater Insurance excluding Individual Policies,2412198.378950857,1776332.5082624408,0.7363956977017061
+2023-24,Stand-alone Health Insurers,Grand Total,individual_other,Individual Insurance excluding Family /Floater Policies,911697.5438563952,718550.8580863974,0.7881460939852867
+2023-24,Stand-alone Health Insurers,Grand Total,total,Total,8639904.8835296,7616042.764870063,0.8814961353786033
+2024-25,Stand-alone Health Insurers,Grand Total,govt_sponsored,Government Sponsored Schemes  including RSBY,634655.7912306981,604514.764128886,0.9525080720631827
+2024-25,Stand-alone Health Insurers,Grand Total,group,Group Insurance Schemes excluding Govt. Sponsored Schemes,5341616.664277006,4936102.288361735,0.9240839615790442
+2024-25,Stand-alone Health Insurers,Grand Total,family_floater,Family/Floater Insurance excluding Individual Policies,2826103.9738653386,2226900.1549731833,0.7879753100263299
+2024-25,Stand-alone Health Insurers,Grand Total,individual_other,Individual Insurance excluding Family /Floater Policies,952171.0402748381,717442.623050105,0.7534808271873293
+2024-25,Stand-alone Health Insurers,Grand Total,total,Total,9754547.46964788,8484959.83051391,0.8698465876470023
